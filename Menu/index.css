@@ -1,0 +1,24 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    background-color: rgb(96, 23, 38);
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    height: 60px;
+    width: 1000px;
+    border: 2px black dotted;
+}
+.img1{
+    height: 50px;
+}
+.icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ul1{
+    display: flex;
+
+}
